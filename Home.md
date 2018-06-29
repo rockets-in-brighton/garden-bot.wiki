@@ -19,7 +19,7 @@
   * local web server
 
 * Configuration
-  * Road map
+  * [Road map](https://github.com/rockets-in-brighton/garden-bot/wiki/Road-Map)
   * Marks
   * Web interface
 
